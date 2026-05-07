@@ -1,5 +1,15 @@
 # @wso2is/admin.users.v1
 
+## 2.38.37
+
+### Patch Changes
+
+- [#10259](https://github.com/wso2/identity-apps/pull/10259) [`2de3739f867501a0d18a29253f5091e37432d2bd`](https://github.com/wso2/identity-apps/commit/2de3739f867501a0d18a29253f5091e37432d2bd) Thanks [@HasiniSama](https://github.com/HasiniSama)! - Add UI support for agent sharing feature
+
+- Updated dependencies [[`2de3739f867501a0d18a29253f5091e37432d2bd`](https://github.com/wso2/identity-apps/commit/2de3739f867501a0d18a29253f5091e37432d2bd)]:
+  - @wso2is/admin.core.v1@2.57.8
+  - @wso2is/i18n@2.40.1
+
 ## 2.38.36
 
 ### Patch Changes
